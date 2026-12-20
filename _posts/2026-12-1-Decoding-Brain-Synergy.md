@@ -60,8 +60,7 @@ Pure synergy can only be able to detect with 100 percent certainty if and only i
 
 Comparing with the gaussian estimator: The synergistic triad and the redundant synchrony. 
 ![](/assests/oinfo3.png)
-![](/assests/oinfo4.ong)
-
+![](/assests/oinfo4.png)
 
 So, what does synergy actually means? It means losing one regions collapses the whole structure. PID or partial information decomposition could attempt to understand the tug-of-war between the redundant and synergistic dominance. But it has some problems. First, it cannot count over 5/6 regions and redundancy was a real issue. *O-Information* bypasses this using two things. First is the TC (total correlation) which rises with more redundant information and DTC (dual total correlation) which captures information shared across multiple variables without copying them globally. 
 
