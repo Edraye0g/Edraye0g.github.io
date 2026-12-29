@@ -1,0 +1,30 @@
+{%- comment -%}
+  Renders a list of reviews.
+  include.posts  — array of posts (required)
+  include.topic  — set to true to hide the topic column
+{%- endcomment -%}
+{%- assign list = include.posts -%}
+{%- assign total = list | size -%}
+<ol class="review-list" reversed>
+  {%- for post in list -%}
+  {%- assign slug = post.categories.first -%}
+  {%- assign topic = site.data.topics | where: "slug", slug | first -%}
+  {%- assign words = post.content | number_of_words -%}
+  {%- assign minutes = words | divided_by: 220 | at_least: 1 -%}
+  {%- assign num = total | minus: forloop.index0 -%}
+  <li class="review-row" data-topic="{{ slug }}">
+    <span class="review-num" aria-hidden="true">{% if num < 10 %}0{% endif %}{{ num }}</span>
+    <div class="review-body">
+      <h3 class="review-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+      <p class="review-excerpt">{{ post.content | strip_html | normalize_whitespace | truncatewords: 28, '&hellip;' }}</p>
+    </div>
+    <div class="review-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+      {%- unless include.topic %}
+      <span class="review-topic">{{ topic.name | default: slug | capitalize }}</span>
+      {%- endunless %}
+      <span class="review-time">{{ minutes }} min</span>
+    </div>
+  </li>
+  {%- endfor -%}
+</ol>

@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{%- assign total = site.posts | size -%}
+{%- assign first = site.posts | last -%}
+{%- assign topic_count = 0 -%}
+{%- for t in site.data.topics -%}{%- assign n = site.categories[t.slug] | size -%}{%- if n > 0 -%}{%- assign topic_count = topic_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+
+<section class="intro container container-wide">
+  <p class="intro-kicker">Literature reviews &mdash; computational psychiatry, neuroscience, complex systems</p>
+  <h1 class="intro-statement">
+    Notes on how the brain navigates <em>uncertainty</em>: how beliefs are formed, updated, and turned into decisions.
+  </h1>
+  <div class="intro-grid">
+    <p class="intro-text">
+      I'm a biomedical engineering undergraduate at KUET. Here I work through recent papers in neuroscience,
+      Bayesian modelling and bioinformatics, and try to restate each one as a clear computational or physiological
+      argument &mdash; what was measured, what was modelled, and what it actually shows.
+    </p>
+    <dl class="intro-facts">
+      <div><dt>Reviews</dt><dd>{{ total }}</dd></div>
+      <div><dt>Topics</dt><dd>{{ topic_count }}</dd></div>
+      <div><dt>Since</dt><dd>{{ first.date | date: "%b %Y" }}</dd></div>
+    </dl>
+  </div>
+  <p class="intro-links">
+    <a href="{{ '/about/' | relative_url }}">Portfolio &amp; CV</a>
+    <a href="{{ '/contact/' | relative_url }}">Get in touch</a>
+  </p>
+</section>
+
+<section class="index container container-wide" aria-labelledby="index-heading">
+  <div class="index-head">
+    <h2 id="index-heading" class="section-label">Index of reviews <span class="count" id="review-count">{{ total }}</span></h2>
+    <nav class="filters" aria-label="Filter by topic">
+      <a href="{{ '/' | relative_url }}" data-filter="all" class="is-active">All</a>
+      {%- for t in site.data.topics -%}
+      {%- assign n = site.categories[t.slug] | size -%}
+      {%- if n > 0 %}
+      <a href="{{ t.url | relative_url }}" data-filter="{{ t.slug }}">{{ t.name }}</a>
+      {%- endif -%}
+      {%- endfor %}
+    </nav>
+  </div>
+
+  {% include review-list.html posts=site.posts %}
+</section>

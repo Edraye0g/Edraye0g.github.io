@@ -1,0 +1,12 @@
+{
+  // Each entry requires name and command; args, cwd, and env are optional.
+  "configurations": [
+    {
+      "name": "example",
+      "command": "echo \"Hello from Winc\"",
+      "args": [],
+      "cwd": ".",
+      "env": {}
+    }
+  ]
+}

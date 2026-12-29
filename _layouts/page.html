@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="page container{% if page.wide %} container-wide{% endif %}">
+  {%- if page.title and page.hide_title != true %}
+  <header class="page-header">
+    {%- if page.kicker %}<p class="post-kicker">{{ page.kicker }}</p>{% endif %}
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    {%- if page.lede %}<p class="page-lede">{{ page.lede }}</p>{% endif %}
+  </header>
+  {%- endif %}
+  <div class="page-content prose">
+    {{ content }}
+  </div>
+</article>

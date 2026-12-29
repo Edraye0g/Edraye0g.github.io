@@ -1,24 +1,28 @@
-theme: minima
-minima:
-  skin: auto
-  date_format: "%Y-%m-%d"
-  social_links:
-    - title: GitHub
-      icon: github
-      url: "https://github.com/Edraye0g"
-  show_excerpts: true
+# Site settings
+title: "Rayeed Al Mutakabbir"
+tagline: "Literature reviews in computational psychiatry & neuroscience"
+description: "Literature reviews by Rayeed Al Mutakabbir on belief updating, decision-making under uncertainty, computational psychiatry, neuroscience and complex systems."
+author: "Rayeed Al Mutakabbir"
+url: "https://edraye0g.github.io"
+baseurl: ""
+lang: en
 
-header_pages:
-  - about.md
-  - contact.md
-  - posts.md
+# All layouts and styles are custom (see _layouts/, assets/main.scss).
+# Minima stays as the theme only as a fallback; none of its CSS is loaded.
+theme: minima
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    disable: true
 
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-title: "Literature Reviews"
-description: "Academic blog reviewing papers in computational psychiatry, neuroscience, and bioinformatics"
-author: "Rayeed Al Mutakabbir"
-url: "https://edraye0g.github.io"
-baseurl: ""
+exclude:
+  - READme.md
+  - .obsidian
+  - .winc

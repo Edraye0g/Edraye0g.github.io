@@ -1,0 +1,26 @@
+---
+layout: page
+title: Archive
+permalink: /posts/
+kicker: Reviews
+lede: Every review, grouped by the month it was written.
+wide: true
+---
+{%- assign months = site.posts | group_by_exp: "post", "post.date | date: '%B %Y'" -%}
+<div class="archive">
+  {%- for m in months %}
+  <section class="archive-group">
+    <h2 class="archive-month">{{ m.name }}</h2>
+    <ul class="archive-list">
+      {%- for post in m.items -%}
+      {%- assign topic = site.data.topics | where: "slug", post.categories.first | first %}
+      <li>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d" }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        <span class="archive-topic">{{ topic.name }}</span>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

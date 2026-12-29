@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign slug = page.topic -%}
+{%- assign topic = site.data.topics | where: "slug", slug | first -%}
+{%- assign posts = site.categories[slug] -%}
+<section class="page container container-wide">
+  <header class="page-header">
+    <p class="post-kicker"><a href="{{ '/' | relative_url }}">Reviews</a> <span aria-hidden="true">/</span> Topic</p>
+    <h1 class="page-title">{{ topic.name }}</h1>
+    <p class="page-lede">{{ topic.blurb }}</p>
+  </header>
+
+  {%- if posts and posts.size > 0 %}
+  <p class="list-caption">{{ posts.size }} {% if posts.size == 1 %}review{% else %}reviews{% endif %}, newest first</p>
+  {% include review-list.html posts=posts topic=true %}
+  {%- else %}
+  <p class="empty-note">Nothing here yet &mdash; reviews in this area are in progress.</p>
+  {%- endif %}
+
+  <p class="back-link"><a href="{{ '/' | relative_url }}">&larr; All reviews</a></p>
+</section>

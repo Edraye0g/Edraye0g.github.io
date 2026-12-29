@@ -1,0 +1,21 @@
+# Topic registry — slug must match the `categories:` value in each post.
+- slug: neuroscience
+  name: Neuroscience
+  url: /neuroscience/
+  blurb: Brain function, value computation, social decision-making and the neural mechanisms of belief.
+- slug: complex
+  name: Complex Systems
+  url: /complex/
+  blurb: Emergence, information theory, extended cognition and the limits of reductionist models.
+- slug: algorithm
+  name: Algorithms
+  url: /algorithm/
+  blurb: Computational models of the mind — Bayesian updating, hierarchical filters, coding theory.
+- slug: bioinformatics
+  name: Bioinformatics
+  url: /bioinformatics/
+  blurb: Computational approaches to biological sequence analysis and genomic data.
+- slug: unhinged
+  name: Unhinged Thoughts
+  url: /unhinged/
+  blurb: Essays and loose hypotheses that don't sit neatly inside a discipline.

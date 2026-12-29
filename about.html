@@ -1,0 +1,186 @@
+---
+layout: default
+title: Portfolio
+permalink: /about/
+description: Rayeed Al Mutakabbir — biomedical engineering undergraduate at KUET working on computational psychiatry, neuroimaging and bioinformatics.
+---
+<article class="cv container container-wide">
+
+  <header class="cv-header">
+    <div class="cv-id">
+      <p class="post-kicker">Portfolio &amp; curriculum vitae</p>
+      <h1 class="cv-name">Rayeed Al Mutakabbir</h1>
+      <p class="cv-role">
+        B.Sc. candidate in Biomedical Engineering, Khulna University of Engineering &amp; Technology<br>
+        Undergraduate Research Assistant in Bioinformatics
+      </p>
+      <p class="cv-status">Open to graduate research positions and academic collaborations.</p>
+      <ul class="cv-links">
+        <li><a href="mailto:mutakabbirmra@gmail.com">mutakabbirmra@gmail.com</a></li>
+        <li><a href="https://github.com/Edraye0g" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/rayeed-al-mutakabbir-24102315b/" rel="noopener">LinkedIn</a></li>
+        <li><a href="{{ '/' | relative_url }}">Reviews ({{ site.posts | size }})</a></li>
+      </ul>
+    </div>
+    <figure class="cv-portrait">
+      <img src="{{ '/assets/Al%20Mutakabbir,M.%20R.jpg' | relative_url }}" alt="Portrait of Rayeed Al Mutakabbir" width="300" height="400" loading="eager">
+    </figure>
+  </header>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Statement</h2>
+    <div class="cv-content prose">
+      <p class="cv-lead">
+        My research asks <em>how the human brain navigates uncertainty, forms beliefs, and makes decisions</em>.
+      </p>
+      <p>
+        I study biomedical engineering at KUET, with a focus on computational psychiatry, cognitive neuroscience and
+        neuroimaging. Combining Bayesian inference with functional near-infrared spectroscopy (fNIRS) and
+        electrophysiological signal analysis (EEG), I investigate the physiological and computational mechanisms
+        behind cognitive biases, stress responses and mental-health dysfunction.
+      </p>
+      <p>
+        Alongside that work I write <a href="{{ '/' | relative_url }}">literature reviews</a> of recent papers in
+        neuroscience, machine learning and bioinformatics, translating theoretical research into clear computational
+        and physiological models.
+      </p>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Research interests</h2>
+    <div class="cv-content">
+      <div class="cv-interests">
+        <div class="cv-interest">
+          <h3>Computational psychiatry</h3>
+          <p>Modelling aberrant belief updating, cognitive distortions and predictive-processing failures with generative frameworks such as the Hierarchical Gaussian Filter and active inference.</p>
+          <p class="cv-keys">Predictive coding &middot; Bayesian brain &middot; HGF</p>
+        </div>
+        <div class="cv-interest">
+          <h3>Decision-making under uncertainty</h3>
+          <p>Value computation, subjective utility and ambiguity, and the prefrontal substrates of social fairness, risk appraisal and cognitive fatigue.</p>
+          <p class="cv-keys">Neuroeconomics &middot; Utility theory &middot; vmPFC &amp; TPJ</p>
+        </div>
+        <div class="cv-interest">
+          <h3>Neuroimaging &amp; biosignals</h3>
+          <p>Processing pipelines for fNIRS and EEG &mdash; motion-artifact reduction, hemodynamic response modelling and time&ndash;frequency dynamics.</p>
+          <p class="cv-keys">fNIRS &middot; EEG &middot; Artifact removal</p>
+        </div>
+        <div class="cv-interest">
+          <h3>Bioinformatics &amp; complex systems</h3>
+          <p>Information theory and maximum entropy, neural connectivity graphs, and computational pipelines for cancer genomic analysis.</p>
+          <p class="cv-keys">Cancer genomics &middot; Information theory &middot; Graph dynamics</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Experience</h2>
+    <div class="cv-content">
+      <div class="cv-entry">
+        <p class="cv-when">Feb 2026 &ndash; present</p>
+        <div class="cv-what">
+          <h3>Undergraduate Research Assistant, Bioinformatics</h3>
+          <p class="cv-where">Bioinformatics &amp; Computational Biology Research</p>
+          <p>Computational research at the intersection of genomics, statistical data science and biomedical machine learning, applied to cancer genomics.</p>
+          <ul>
+            <li>Built and trained supervised and unsupervised models on high-dimensional genomic data for molecular tumour subtyping, biomarker identification and predictive feature modelling.</li>
+            <li>Exploratory data analysis, hypothesis testing, normalisation workflows and differential gene-expression analysis.</li>
+            <li>Publication-grade figures: heatmaps, volcano plots, PCA/t-SNE projections and pathway diagrams.</li>
+            <li>Contributed to manuscript drafting, literature synthesis and interpretation of results in a multidisciplinary team.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Selected projects</h2>
+    <div class="cv-content">
+      <div class="cv-entry">
+        <p class="cv-when">fNIRS</p>
+        <div class="cv-what">
+          <h3>Motion-artifact correction &amp; hemodynamic processing</h3>
+          <p>Filtering workflows for prefrontal fNIRS recordings: wavelet-based motion-artifact removal, baseline-drift reduction and modified Beer&ndash;Lambert transforms to extract &Delta;HbO and &Delta;HbR.</p>
+          <p class="cv-keys">Python &middot; SciPy &middot; Wavelet filtering &middot; Optical imaging</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-when">EEG</p>
+        <div class="cv-what">
+          <h3>Panic-like stress severity detection</h3>
+          <p>An electrophysiological pipeline extracting band power (delta, theta, alpha, beta) and spectral entropy from multichannel EEG, relating fronto-cortical asymmetry to autonomic reactivity.</p>
+          <p class="cv-keys">EEG processing &middot; Spectral entropy &middot; Python</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-when">PPG</p>
+        <div class="cv-what">
+          <h3>Real-time photoplethysmography metrics</h3>
+          <p>Pulse-oximetry and finger-PPG processing with adaptive-threshold peak detection to compute instantaneous pulse rate, pulse arrival time and time-domain HRV under baseline and stress.</p>
+          <p class="cv-keys">Pulse oximetry &middot; HRV &middot; Peak detection &middot; MATLAB / Python</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-when">Writing</p>
+        <div class="cv-what">
+          <h3>Literature reviews ({{ site.posts | size }} to date)</h3>
+          <p>Long-form critiques of recent peer-reviewed work in computational neurobiology, economic decision-making, Bayesian learning and complex systems. <a href="{{ '/' | relative_url }}">Read the index&nbsp;&rarr;</a></p>
+          <p class="cv-keys">Scientific writing &middot; Computational modelling &middot; Critique</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Skills</h2>
+    <div class="cv-content">
+      <dl class="cv-skills">
+        <div><dt>Programming</dt><dd>Python (NumPy, SciPy, pandas, Matplotlib), MATLAB / GNU Octave, R, C / C++, Bash</dd></div>
+        <div><dt>Signals &amp; imaging</dt><dd>fNIRS hemodynamic modelling, EEG time&ndash;frequency decomposition, HRV analysis, wavelet and FIR/IIR filter design, artifact subspace reconstruction</dd></div>
+        <div><dt>Theory</dt><dd>Bayesian inference, Hierarchical Gaussian Filter, maximum entropy, Markov decision processes, information theory</dd></div>
+        <div><dt>Tools</dt><dd>Linux / WSL, Git, LaTeX &amp; Overleaf, Jupyter, Jekyll</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-label">Education</h2>
+    <div class="cv-content">
+      <div class="cv-entry">
+        <p class="cv-when">Oct 2023 &ndash; present</p>
+        <div class="cv-what">
+          <h3>B.Sc. in Biomedical Engineering</h3>
+          <p class="cv-where">Khulna University of Engineering &amp; Technology (KUET)</p>
+          <p>Biomedical instrumentation, neural engineering, physiological control systems, biomedical signal processing, biomaterials and medical imaging.</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-when">2020 &ndash; 2022</p>
+        <div class="cv-what">
+          <h3>Higher Secondary Certificate &mdash; GPA 5.00</h3>
+          <p class="cv-where">Saint Joseph Higher Secondary School, Asad Gate, Dhaka</p>
+        </div>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-when">2016 &ndash; 2020</p>
+        <div class="cv-what">
+          <h3>Secondary School Certificate &mdash; GPA 5.00</h3>
+          <p class="cv-where">Ideal School and College, Motijheel, Dhaka</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cv-section cv-closing">
+    <h2 class="cv-label">Contact</h2>
+    <div class="cv-content">
+      <p class="cv-lead">
+        If you work on computational neuroscience, want to discuss a paper, or know of a graduate opening,
+        I'd like to hear from you &mdash; <a href="mailto:mutakabbirmra@gmail.com">mutakabbirmra@gmail.com</a>.
+      </p>
+    </div>
+  </section>
+
+</article>

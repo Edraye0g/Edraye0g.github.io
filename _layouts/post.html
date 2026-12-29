@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{%- assign words = content | number_of_words -%}
+{%- assign minutes = words | divided_by: 220 | at_least: 1 -%}
+{%- assign slug = page.categories.first -%}
+{%- assign topic = site.data.topics | where: "slug", slug | first -%}
+<article class="post container" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <p class="post-kicker">
+      <a href="{{ '/' | relative_url }}">Reviews</a>
+      {%- if topic %} <span aria-hidden="true">/</span> <a href="{{ topic.url | relative_url }}">{{ topic.name }}</a>{% endif %}
+    </p>
+    <h1 class="post-title" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %B %Y" }}</time>
+      <span aria-hidden="true">&middot;</span>
+      <span>{{ minutes }} min read</span>
+      <span aria-hidden="true">&middot;</span>
+      <span itemprop="author">Rayeed Al Mutakabbir</span>
+    </p>
+  </header>
+
+  <div class="post-content prose" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    <p class="post-signoff">
+      Questions, corrections or disagreements are welcome &mdash;
+      <a href="mailto:mutakabbirmra@gmail.com?subject={{ page.title | url_encode }}">write to me</a>.
+    </p>
+    <nav class="post-pager" aria-label="More reviews">
+      {%- if page.previous %}
+      <a class="pager-prev" href="{{ page.previous.url | relative_url }}">
+        <span class="pager-label">Earlier</span>
+        <span class="pager-title">{{ page.previous.title | escape }}</span>
+      </a>
+      {%- else %}<span></span>{%- endif %}
+      {%- if page.next %}
+      <a class="pager-next" href="{{ page.next.url | relative_url }}">
+        <span class="pager-label">Later</span>
+        <span class="pager-title">{{ page.next.title | escape }}</span>
+      </a>
+      {%- endif %}
+    </nav>
+  </footer>
+</article>
