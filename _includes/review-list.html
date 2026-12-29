@@ -23,7 +23,6 @@
       {%- unless include.topic %}
       <span class="review-topic">{{ topic.name | default: slug | capitalize }}</span>
       {%- endunless %}
-      <span class="review-time">{{ minutes }} min</span>
     </div>
   </li>
   {%- endfor -%}
